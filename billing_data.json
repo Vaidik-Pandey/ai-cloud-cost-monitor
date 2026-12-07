@@ -1,0 +1,34 @@
+{
+  "AccountId": "123456789012",
+  "TimePeriod": {
+    "Start": "2026-11-01",
+    "End": "2026-11-30"
+  },
+  "TotalCost": 145.50,
+  "Services": [
+    {
+      "ServiceName": "Amazon Elastic Compute Cloud - Compute",
+      "Cost": 85.20,
+      "UsageAmount": "730 Hours",
+      "UsageType": "BoxUsage:t3.medium"
+    },
+    {
+      "ServiceName": "Amazon Simple Storage Service",
+      "Cost": 12.50,
+      "UsageAmount": "500 GB-Mo",
+      "UsageType": "TimedStorage-ByteHrs"
+    },
+    {
+      "ServiceName": "Amazon Relational Database Service",
+      "Cost": 45.80,
+      "UsageAmount": "730 Hours",
+      "UsageType": "InstanceUsage:db.t3.micro"
+    },
+    {
+      "ServiceName": "AWS Lambda",
+      "Cost": 2.00,
+      "UsageAmount": "1,000,000 Requests",
+      "UsageType": "Request"
+    }
+  ]
+}
